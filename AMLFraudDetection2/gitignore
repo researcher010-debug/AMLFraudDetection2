@@ -1,0 +1,15 @@
+# VS Code
+.vscode/
+
+# Ignore all files inside Data/source
+Data/source/*
+Data/models/*
+Data/results/*
+
+__pycache__/*
+
+
+# Keep the directory structure (optional)
+!Data/source/.gitkeep
+!Data/models/.gitkeep
+!Data/results/.gitkeep

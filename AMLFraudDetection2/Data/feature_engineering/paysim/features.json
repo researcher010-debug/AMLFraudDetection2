@@ -1,0 +1,43 @@
+{
+    "OldFeatures": [
+        "step",
+        "type",
+        "amount",
+        "nameOrig",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "nameDest",
+        "oldbalanceDest",
+        "newbalanceDest",
+        "isFraud"
+    ],
+    "NewFeatures": [
+        "beh_mean_amt",
+        "beh_std_amt",
+        "beh_median_amt",
+        "beh_tx_count",
+        "beh_tx_freq",
+        "beh_time_diff",
+        "beh_time_mean",
+        "beh_roll_mean_3",
+        "beh_roll_std_3",
+        "beh_mean_balance",
+        "sender_balance_change",
+        "beh_mean_balance_change",
+        "dev_abs_amt",
+        "dev_z_amt",
+        "dev_ratio_amt",
+        "dev_balance_diff",
+        "dev_balance_ratio",
+        "dev_roll_spike",
+        "dev_spike",
+        "dev_extreme",
+        "dev_freq_spike",
+        "sender_bal_diff",
+        "receiver_bal_diff",
+        "balance_error",
+        "balance_mismatch_flag",
+        "amt_balance_ratio",
+        "log_amount"
+    ]
+}
